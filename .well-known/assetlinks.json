@@ -1,1 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.whiznuakzannex_ops.twa",
+        "sha256_cert_fingerprints": ["1E:BE:30:30:2A:BF:BA:54:19:62:68:BA:84:7D:5D:D2:01:94:8C:06:55:3A:D2:B5:9E:F8:B5:66:74:4C:16:13"]
+      }
+    }]
 
